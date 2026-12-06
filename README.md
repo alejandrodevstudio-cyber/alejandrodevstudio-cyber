@@ -41,7 +41,7 @@ Development focus:
 - Application logic and problem-solving.
 - AI-assisted software development.
 
-### Price Business Comparison
+### Price Business Comparison App
 
 **Private Project**
 
