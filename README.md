@@ -41,7 +41,7 @@ Development focus:
 - Application logic and problem-solving.
 - AI-assisted software development.
 
-### Cestia
+### Price Business Comparison
 
 **Private Project**
 
