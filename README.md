@@ -4,6 +4,16 @@
 
 ## About Me
 
+*Building digital products with code, AI and curiosity.*
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![AI Development](https://img.shields.io/badge/AI_Assisted_Development-7C3AED?style=for-the-badge)
+
+---
+
 I'm an early-career software developer passionate about artificial intelligence, software engineering and digital product innovation.
 
 I combine an entrepreneurial background with a builder mindset, analytical thinking, creative problem-solving and a strong commitment to continuous learning.
