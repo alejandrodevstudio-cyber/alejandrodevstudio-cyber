@@ -1,97 +1,53 @@
----
+<div align="center">
 
-## About Me
+![Aledev Developer Studio — Alejandro, Junior Software Developer](assets/header.svg)
 
-I'm an early-career software developer focused on **AI-assisted development**, **software engineering fundamentals** and **digital product creation**.
+**Building digital products with code, AI and curiosity.**
 
-I bring an entrepreneurial background, a builder mindset and a strong interest in solving real-world problems through practical digital solutions.
-
-### Profile Snapshot
-
-- Based in Spain
-- Open to remote opportunities
-- Interested in software development, AI-assisted engineering and digital products
-- Focused on learning by building, validating and improving
-
----
-
-## Tech Stack
-
-**Core Tools**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI_Assisted_Development-7954C9?style=for-the-badge)
 
-**Development Focus**  
-AI-assisted development • debugging • problem-solving • product thinking • UX/UI awareness • technical documentation
+</div>
 
----
+## 01 / About Me
 
-## Featured Projects
+I'm an early-career software developer focused on **AI-assisted development, software engineering fundamentals and digital product creation**. My background in education and entrepreneurship brings creativity, ownership and analytical problem-solving to my work.
 
-<table>
-<tr>
-<td valign="top" width="50%">
+**Core tools:** JavaScript (foundational knowledge), Git, GitHub and Visual Studio Code. My development focus includes debugging, technical documentation and user-centred design.
 
-### Bilingual Educational Game  
-**Private Project — In Development**
+## 02 / Selected Projects
 
-Interactive educational application with a focus on:
+![Bilingual Educational Game — private, in development; Cestia — private price comparison concept](assets/projects.svg)
 
-- Game-based learning
-- Progressive difficulty
-- Bilingual content
-- Accessible UX
-- Application logic
-- AI-assisted development
+- **Bilingual Educational Game:** Interactive learning, progressive difficulty, bilingual content and application logic.
+- **Cestia:** A price comparison application concept, exploring data organisation and user-centred design.
 
-</td>
-<td valign="top" width="50%">
+Proprietary code, designs and product details are not publicly shared.
 
-### Cestia  
-**Private Project**
+## 03 / Development Mindset
 
-Digital price comparison application concept focused on:
+![Define requirements, plan tasks, build with AI assistance, review and test, refine](assets/workflow.svg)
 
-- Product architecture
-- Data organisation
-- Search and filtering
-- User-centred design
-- Scalability thinking
+My approach is to understand problems, break them into manageable tasks, use AI strategically, review code and improve through iteration.
 
-</td>
-</tr>
-</table>
+## 04 / Currently Learning
 
-> Project repositories and proprietary materials are kept private to protect intellectual property.
+![Learning roadmap: JavaScript, algorithms, architecture, testing, APIs and engineering practices](assets/learning.svg)
 
----
+I am strengthening these skills through practical learning and independent development exercises.
 
-## Development Mindset
+## 05 / Beyond Code
 
-- Define clear requirements before building
-- Break complex problems into manageable tasks
-- Use AI tools strategically, not passively
-- Review, validate and refine generated code
-- Improve functionality through iteration and debugging
-- Document decisions and learn continuously
+I enjoy transforming ideas into practical digital solutions. My interests include artificial intelligence, web and mobile applications, SaaS, automation and digital product innovation.
 
----
+![Open to early-career opportunities and remote collaboration from Spain](assets/footer.svg)
 
-## Currently Learning
+<div align="center">
 
-- Modern JavaScript and programming fundamentals
-- Algorithms and data structures
-- Software architecture and design patterns
-- Automated testing and debugging
-- API integration
-- Software engineering best practices
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandro-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alejandro-mengual-08769a53)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail)](mailto:alejandro.devstudio@gmail.com)
 
----
-
-## Beyond Code
-
-My background in **education** and **entrepreneurship** has strengthened skills in communication, adaptability, creativity, ownership and analytical thinking.
-
-I enjoy transforming ideas into functional digital products with real-world value.
+</div>
