@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aledev Developer Studio — Alejandro, Junior Software Developer](assets/header.svg)
+![Aledev Developer Studio — Alejandro, Junior Software Developer](header.svg)
 
 **Building digital products with code, AI and curiosity.**
 
@@ -20,22 +20,22 @@ I'm an early-career software developer focused on **AI-assisted development, sof
 
 ## 02 / Selected Projects
 
-![Bilingual Educational Game — private, in development; Cestia — private price comparison concept](assets/projects.svg)
+![Bilingual Educational Game — private, in development; Cestia — private price comparison concept](projects.svg)
 
 - **Bilingual Educational Game:** Interactive learning, progressive difficulty, bilingual content and application logic.
-- **Cestia:** A price comparison application concept, exploring data organisation and user-centred design.
+- **Price Business Comparison App:** A price comparison application concept, exploring data organisation and user-centred design.
 
 Proprietary code, designs and product details are not publicly shared.
 
 ## 03 / Development Mindset
 
-![Define requirements, plan tasks, build with AI assistance, review and test, refine](assets/workflow.svg)
+![Define requirements, plan tasks, build with AI assistance, review and test, refine](workflow.svg)
 
 My approach is to understand problems, break them into manageable tasks, use AI strategically, review code and improve through iteration.
 
 ## 04 / Currently Learning
 
-![Learning roadmap: JavaScript, algorithms, architecture, testing, APIs and engineering practices](assets/learning.svg)
+![Learning roadmap: JavaScript, algorithms, architecture, testing, APIs and engineering practices](learning.svg)
 
 I am strengthening these skills through practical learning and independent development exercises.
 
@@ -43,7 +43,7 @@ I am strengthening these skills through practical learning and independent devel
 
 I enjoy transforming ideas into practical digital solutions. My interests include artificial intelligence, web and mobile applications, SaaS, automation and digital product innovation.
 
-![Open to early-career opportunities and remote collaboration from Spain](assets/footer.svg)
+![Open to early-career opportunities and remote collaboration from Spain](footer.svg)
 
 <div align="center">
 
