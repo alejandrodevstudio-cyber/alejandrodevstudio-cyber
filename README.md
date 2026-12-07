@@ -20,8 +20,6 @@ I'm an early-career software developer focused on **AI-assisted development, sof
 
 ## 02 / Technical Toolkit
 
-## 02 / Technical Toolkit
-
 ![Technical Toolkit](toolkit.svg)
 
 My core toolkit includes **JavaScript (foundational knowledge), Git, GitHub and Visual Studio Code**.
