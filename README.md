@@ -20,9 +20,13 @@ I'm an early-career software developer focused on **AI-assisted development, sof
 
 ## 02 / Technical Toolkit
 
-**Core tools:** JavaScript (foundational knowledge), Git, GitHub and Visual Studio Code.
+## 02 / Technical Toolkit
 
-**Development focus:** AI coding agents, prompt engineering, debugging, technical documentation and user-centred design.
+![Technical Toolkit](toolkit.svg)
+
+My core toolkit includes **JavaScript (foundational knowledge), Git, GitHub and Visual Studio Code**.
+
+My development focus includes **AI-assisted workflows, prompt engineering, debugging, technical documentation, user-centred design and practical problem-solving**.
 
 ## 03 / Selected Projects
 
