@@ -12,36 +12,51 @@
 
 </div>
 
+---
+
 ## 01 / About Me
 
-I'm an early-career software developer focused on **AI-assisted development, software engineering fundamentals and digital product creation**. My background in education and entrepreneurship brings creativity, ownership and analytical problem-solving to my work.
+I'm an early-career software developer focused on **AI-assisted development, software engineering fundamentals and digital product creation**.
 
-**Core tools:** JavaScript (foundational knowledge), Git, GitHub and Visual Studio Code. My development focus includes debugging, technical documentation and user-centred design.
+My background in education and entrepreneurship brings **creativity, ownership and analytical problem-solving** to my work.
+
+**Core tools:** JavaScript (foundational knowledge), Git, GitHub and Visual Studio Code.  
+**Development focus:** debugging, technical documentation, user-centred design and practical product thinking.
+
+---
 
 ## 02 / Selected Projects
 
-![Bilingual Educational Game — private, in development; Cestia — private price comparison concept](projects.svg)
+![Selected Projects](projects.svg)
 
-- **Bilingual Educational Game:** Interactive learning, progressive difficulty, bilingual content and application logic.
-- **Price Business Comparison App:** A price comparison application concept, exploring data organisation and user-centred design.
+- **Bilingual Educational Game:** Interactive learning experience with progressive difficulty, bilingual content and application logic.
+- **Price Comparison Application Concept:** A private digital product concept focused on structured information, search logic, filtering and user-centred design.
 
 Proprietary code, designs and product details are not publicly shared.
 
+---
+
 ## 03 / Development Mindset
 
-![Define requirements, plan tasks, build with AI assistance, review and test, refine](workflow.svg)
+![Development Workflow](workflow.svg)
 
-My approach is to understand problems, break them into manageable tasks, use AI strategically, review code and improve through iteration.
+My approach is to understand problems, break them into manageable tasks, use AI strategically, review code carefully and improve through iteration.
+
+---
 
 ## 04 / Currently Learning
 
-![Learning roadmap: JavaScript, algorithms, architecture, testing, APIs and engineering practices](learning.svg)
+![Learning Roadmap](learning.svg)
 
-I am strengthening these skills through practical learning and independent development exercises.
+I am strengthening these skills through practical learning, independent development exercises and continuous improvement.
+
+---
 
 ## 05 / Beyond Code
 
-I enjoy transforming ideas into practical digital solutions. My interests include artificial intelligence, web and mobile applications, SaaS, automation and digital product innovation.
+I enjoy transforming ideas into practical digital solutions.
+
+My interests include **artificial intelligence, web and mobile applications, SaaS, automation and digital product innovation**.
 
 ![Open to early-career opportunities and remote collaboration from Spain](footer.svg)
 
